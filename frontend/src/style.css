@@ -1,0 +1,23 @@
+:root{
+  --accent:#2563eb;
+  --bg:#f8fafc;
+  --card:#fff;
+}
+
+body{font-family:Inter,Arial,sans-serif;background:var(--bg);margin:0}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:12px 24px;background:white;box-shadow:0 4px 12px rgba(0,0,0,0.06)}
+.brand{font-weight:700;color:var(--accent)}
+.container{max-width:1100px;margin:24px auto;padding:0 16px}
+h2{color:#0f172a}
+.summary-cards{display:flex;gap:16px;margin-bottom:18px}
+.summary-cards .card{flex:1;background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+.two-col{display:flex;gap:18px}
+.add-form{flex:1;background:var(--card);padding:16px;border-radius:10px}
+.recent{flex:1}
+.tx-table{width:100%;border-collapse:collapse}
+.tx-table th, .tx-table td{padding:12px;border-bottom:1px solid #eee}
+.del-btn{background:#ef4444;color:white;border:none;padding:8px 10px;border-radius:8px;cursor:pointer}
+input, select, button{font-size:15px;padding:10px;border-radius:8px;border:1px solid #e6e9ef}
+button{background:var(--accent);color:white;border:none}
+.upload-result table{width:100%;border-collapse:collapse;margin-top:12px}
+.upload-result th, .upload-result td{padding:10px;border:1px solid #eee}
